@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brijmohan Parsad | Python Devloper, Data Analyst & Full STack Devloper</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 backdrop-blur-md bg-gray-900/80 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">BRIJMOHAN PRASAD</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="px-3 py-2 rounded-md text-sm font-medium hover:text-purple-400 transition">Home</a>
+                        <a href="#about" class="px-3 py-2 rounded-md text-sm font-medium hover:text-purple-400 transition">About</a>
+                        <a href="#skills" class="px-3 py-2 rounded-md text-sm font-medium hover:text-purple-400 transition">Skills</a>
+                        <a href="#projects" class="px-3 py-2 rounded-md text-sm font-medium hover:text-purple-400 transition">Projects</a>
+                        <a href="#education" class="px-3 py-2 rounded-md text-sm font-medium hover:text-purple-400 transition">Education</a>
+                        <a href="#contact" class="px-3 py-2 rounded-md text-sm font-medium hover:text-purple-400 transition">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button p-2 rounded-md text-gray-400 hover:text-white focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden md:hidden fixed inset-0 z-40 backdrop-blur-md bg-gray-900/90">
+        <div class="flex flex-col items-center justify-center h-full">
+            <a href="#home" class="px-3 py-4 text-xl font-medium hover:text-purple-400 transition">Home</a>
+            <a href="#about" class="px-3 py-4 text-xl font-medium hover:text-purple-400 transition">About</a>
+            <a href="#skills" class="px-3 py-4 text-xl font-medium hover:text-purple-400 transition">Skills</a>
+            <a href="#projects" class="px-3 py-4 text-xl font-medium hover:text-purple-400 transition">Projects</a>
+            <a href="#education" class="px-3 py-4 text-xl font-medium hover:text-purple-400 transition">Education</a>
+            <a href="#contact" class="px-3 py-4 text-xl font-medium hover:text-purple-400 transition">Contact</a>
+            <button class="close-mobile-menu mt-8 p-2 rounded-full border border-gray-700 hover:bg-gray-800">
+                <i data-feather="x"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                        Hi, I'm <span class="bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">Brijmohan Parsad</span>
+                    </h1>
+                    <h2 class="text-xl md:text-2xl text-gray-400">
+                        Full Stack & Python Devloper • Data Analyst • Froex Trader
+                    </h2>
+                    <p class="text-gray-400 max-w-lg">
+                        I create beautiful, functional websites and applications that help businesses grow and succeed in the digital world.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="https://drive.google.com/file/d/1OallMCONP_mXE_eur2kD_KAAvAR50_SH/view?usp=sharing" class="px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full font-medium hover:opacity-90 transition">
+                            Download Resume
+                        </a>
+                        <a href="#projects" class="px-6 py-3 border border-gray-700 rounded-full font-medium hover:bg-gray-800 transition">
+                            View Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="relative" data-aos="fade-left">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500 to-blue-600 rounded-3xl blur-3xl opacity-20"></div>
+                    <div class="relative bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-3xl overflow-hidden">
+                        <img style="height: 800px; width: 1000px;" src="port.jpeg" alt="Brijmohan Parsad" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">About Me</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto" data-aos="fade-up" data-aos-delay="100"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6" data-aos="fade-right">
+                    <p class="text-gray-400">
+                        I'm a motivated Full-Stack Software Developer with hands-on experience building scalable web applications using Django, FastAPI, React.js, and modern JavaScript.
+                    </p>
+                    <p class="text-gray-400">
+                       My journey in software development started during my B.Tech years, where I delivered real-world projects in e-commerce, education platforms, and data visualization.
+                    <p class="text-gray-400">
+                       I specialize in creating clean, containerized (Docker) full-stack solutions with secure RESTful APIs, and I'm passionate about integrating AI/ML models (such as TensorFlow CNNs) to create smarter, more impactful applications.
+                    </p>
+                    <div class="pt-4">
+                        <a href="#contact" class="inline-flex items-center text-purple-400 hover:text-purple-300 transition">
+                            Get in touch <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl p-6 hover:bg-gray-700/50 transition">
+                        <div class="text-purple-400 mb-3">
+                            <i data-feather="database" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-medium mb-2">Data Analysis</h3>
+                        <p class="text-sm text-gray-400">
+                            Cleaning, transforming, and visualizing data to uncover hidden patterns and insights.
+                        </p>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl p-6 hover:bg-gray-700/50 transition">
+                        <div class="text-blue-400 mb-3">
+                            <i data-feather="cpu" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-medium mb-2">Python Devloper</h3>
+                        <p class="text-sm text-gray-400">
+                            Designing and deploying machine learning models for real-world applications.
+                        </p>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl p-6 hover:bg-gray-700/50 transition">
+                        <div class="text-green-400 mb-3">
+                            <i data-feather="code" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-medium mb-2">Full Stack Devloper</h3>
+                        <p class="text-sm text-gray-400">
+                            Developing autonomous AI systems that can plan and execute complex tasks.
+                        </p>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl p-6 hover:bg-gray-700/50 transition">
+                        <div class="text-yellow-400 mb-3">
+                            <i data-feather="bar-chart-2" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-medium mb-2">Froex Trader</h3>
+                        <p class="text-sm text-gray-400">
+                            Creating dashboards and reports to drive data-informed decision making.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+<!-- Skills Section -->
+<section id="skills" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Skills & Expertise</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto" data-aos="fade-up" data-aos-delay="100"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div data-aos="fade-right">
+                <h3 class="text-xl font-medium mb-6">Technical Skills</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>Python (DSA)</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>JavaScript (ES6+)</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>SQL</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>Django / FastAPI</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>HTML5 / CSS3 (Flexbox, Grid)</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>TensorFlow (CNN)</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 60%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>Docker / AWS</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-purple-500 to-blue-500 h-2.5 rounded-full" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div data-aos="fade-left">
+                <h3 class="text-xl font-medium mb-6">Tools & Technologies</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="w-10 h-10 mb-2" alt="Python">
+                        <span class="text-sm">Python</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-10 h-10 mb-2" alt="JavaScript">
+                        <span class="text-sm">JavaScript</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" class="w-10 h-10 mb-2" alt="Django">
+                        <span class="text-sm">Django</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" class="w-10 h-10 mb-2" alt="MySQL">
+                        <span class="text-sm">MySQL</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" class="w-10 h-10 mb-2" alt="PostgreSQL">
+                        <span class="text-sm">PostgreSQL</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" class="w-10 h-10 mb-2" alt="Docker">
+                        <span class="text-sm">Docker</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" class="w-10 h-10 mb-2" alt="AWS">
+                        <span class="text-sm">AWS</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" class="w-10 h-10 mb-2" alt="Git">
+                        <span class="text-sm">Git</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-10 h-10 mb-2" alt="HTML5">
+                        <span class="text-sm">HTML5</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-10 h-10 mb-2" alt="CSS3">
+                        <span class="text-sm">CSS3</span>
+                    </div>
+                    <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-lg p-4 flex flex-col items-center justify-center hover:bg-gray-700/50 transition">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" class="w-10 h-10 mb-2" alt="TensorFlow">
+                        <span class="text-sm">TensorFlow</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Projects Section -->
+    <!-- Projects Section -->
+<section id="projects" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Featured Projects</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto" data-aos="fade-up" data-aos-delay="100"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1: Har Ghar Tuition App -->
+            <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl overflow-hidden hover:shadow-lg transition" data-aos="fade-up">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://theninehertz.com/wp-content/uploads/2021/12/Features-of-Tutor-App-for-Teachers.jpg" alt="Har Ghar Tuition App" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-medium mb-2">Har Ghar Tuition App</h3>
+                    <p class="text-gray-400 mb-4">
+                        Developed a full-stack web application to connect tutors and students for home-based tuition services. Built with Django for backend (user authentication, database management using SQLite), and JavaScript for interactivity. Containerized using Docker and Docker Compose for scalable, portable deployment.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Django</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">JavaScript</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Docker</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">SQLite</span>
+                    </div>
+                    <a href="https://github.com/jjBrij" class="text-purple-400 hover:text-purple-300 text-sm font-medium inline-flex items-center">
+                        View on GitHub <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Project 2: Django-Powered E-Commerce Platform -->
+            <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl overflow-hidden hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://cdn.dribbble.com/userupload/13879924/file/original-3af171a6ceae409c003fa0e8771f075f.png?format=webp&resize=400x300&vertical=center" alt="E-Commerce Platform" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-medium mb-2">Django-Powered E-Commerce Platform</h3>
+                    <p class="text-gray-400 mb-4">
+                        Full-stack e-commerce application featuring user authentication, product catalog, shopping cart, and order management. Integrated responsive frontend with HTML (54.3%), CSS (2.7%), JavaScript (3.4%), and Python (39.6%) backend logic using Django & SQLite. Focused on intuitive UX with advanced search, filtering, and navigation.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Django</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">React.js</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Python</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Google Drive</span>
+                    </div>
+                    <a href="https://github.com/jjBrij" class="text-purple-400 hover:text-purple-300 text-sm font-medium inline-flex items-center">
+                        View on GitHub <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Project 3: 2024 Lok Sabha Election Analysis Dashboard -->
+            <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl overflow-hidden hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://i.ytimg.com/vi/BAAV8oOw3_I/maxresdefault.jpg" alt="Election Analysis Dashboard" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-medium mb-2">2024 Lok Sabha Election Analysis Dashboard</h3>
+                    <p class="text-gray-400 mb-4">
+                        Interactive Power BI dashboard analyzing 2024 Indian General Election data — national vote share, state-wise turnout, constituency performance, and demographics. Performed data cleaning/transformation in Excel & MySQL, built relational models, and created four modules (Overall, State Demographics, Constituency, State Analysis) with slicers and drill-down features.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Power BI</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">MySQL</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">Excel</span>
+                        <span class="text-xs bg-gray-700 px-2 py-1 rounded">DAX</span>
+                    </div>
+                    <a href="https://github.com/jjBrij" class="text-purple-400 hover:text-purple-300 text-sm font-medium inline-flex items-center">
+                        View on GitHub <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-12">
+            <a href="https://github.com/jjBrij" class="inline-flex items-center px-6 py-3 border border-gray-700 rounded-full font-medium hover:bg-gray-800 transition">
+                View All Projects on GitHub <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+   <!-- Education Section -->
+<section id="education" class="py-20 bg-gray-800/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Education</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto" data-aos="fade-up" data-aos-delay="100"></div>
+        </div>
+
+        <div class="space-y-8 max-w-4xl mx-auto">
+            <!-- B.Tech Card -->
+            <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl p-8 hover:bg-gray-700/50 transition shadow-lg" data-aos="fade-up">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                    <div class="flex items-center gap-6">
+                        <div class="flex-shrink-0">
+                            <img src="https://www.collegebatch.com/static/clg-gallery/dit-university-dehradun-229164.jpg" 
+                                 alt="Tula’s Institute Campus" 
+                                 class="w-24 h-24 object-cover rounded-lg shadow-md">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white">B.Tech in Computer Science</h3>
+                            <p class="text-lg text-purple-400 mt-1">Tula’s Institute, Dehradun</p>
+                            <p class="text-gray-400 mt-2">Affiliated to Uttarakhand Technical University</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <span class="inline-block bg-gradient-to-r from-purple-600 to-blue-600 text-white px-4 py-2 rounded-full font-medium">
+                            2021 – 2025
+                        </span>
+                        <p class="text-xl font-bold text-white mt-3">72%</p>
+                    </div>
+                </div>
+                <div class="mt-6 text-gray-300">
+                    <p>Focused on core computer science subjects including Algorithms, Data Structures, Database Systems, Web Development, and Artificial Intelligence. Developed strong programming and problem-solving foundation through academic projects and practical implementations.</p>
+                </div>
+            </div>
+
+            <!-- Intermediate (+2) Card -->
+            <div class="bg-gray-800/50 backdrop-blur-md border border-gray-700 rounded-xl p-6 hover:bg-gray-700/50 transition" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold">Intermediate (10+2) – PCM</h3>
+                        <p class="text-gray-400">College of Commerce, Arts & Science, Patna</p>
+                    </div>
+                    <div class="mt-3 md:mt-0">
+                        <span class="bg-gray-700 text-white px-4 py-2 rounded-full font-medium">65%</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-gray-300">
+                    Completed higher secondary education with Physics, Chemistry, and Mathematics as core subjects.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Get In Touch</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto" data-aos="fade-up" data-aos-delay="100"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-medium mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="text-purple-400 mt-1 mr-4">
+                                <i data-feather="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Email</h4>
+                                <a href="mailto:brijmohan2204@gmail.com" class="text-gray-400 hover:text-purple-400 transition">brijmohan2204@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-blue-400 mt-1 mr-4">
+                                <i data-feather="phone" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Phone</h4>
+                                <a href="tel:+1234567890" class="text-gray-400 hover:text-blue-400 transition">+91 7461014220</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-green-400 mt-1 mr-4">
+                                <i data-feather="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Location</h4>
+                                <p class="text-gray-400">Gurugram,India</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h3 class="text-xl font-medium mb-6">Social Media</h3>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/jjsbrij/" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-purple-500 transition">
+                                <i data-feather="linkedin" class="w-5 h-5"></i>
+                            </a>
+                            <a href="https://github.com/jjBrij" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-400 transition">
+                                <i data-feather="github" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-red-500 transition">
+                                <i data-feather="youtube" class="w-5 h-5"></i>
+                            </a>
+                            <a href="https://www.instagram.com/jj_brij/" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-500 transition">
+                                <i data-feather="instagram" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-1">Name</label>
+                            <input type="text" id="name" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-1">Email</label>
+                            <input type="email" id="email" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium mb-1">Subject</label>
+                            <input type="text" id="subject" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full font-medium hover:opacity-90 transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-xl font-bold bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">BRIJMOHAN PRASAD</span>
+                    <p class="text-gray-400 mt-2">Data Analyst • AI Engineer • Agentic AI Developer</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/jjsbrij/" class="text-gray-400 hover:text-purple-400 transition">
+                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://github.com/jjBrij" class="text-gray-400 hover:text-blue-400 transition">
+                        <i data-feather="github" class="w-5 h-5"></i>
+                    </a>
+                    <a href="brijmohan2204@gmail.com" class="text-gray-400 hover:text-red-500 transition">
+                        <i data-feather="mail" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-green-500 transition">
+                        <i data-feather="phone" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+                <p>© 2023 Brijmohan Parsad. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-lg flex items-center justify-center hover:scale-105 transition transform duration-200 hidden back-to-top">
+        <i data-feather="arrow-up" class="w-5 h-5 text-white"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
